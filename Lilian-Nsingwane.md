@@ -1,4 +1,4 @@
-# Exercicio 1 
+#  Exercicio 1 
 **Descricao do problema**
 Em diversos paises do mundo, particularmente nos PVD’s, como caso de Mocambique o desenvolvimento rural é um dos objectivos mais importantes para o Estado. (Watts, 1991:46)
 no entanto existem varios estudos que tem sido feitos sobre o desenvolvimento da agricultura, mercado e melhoria de nivel de produtividade e rendimento das familias rurais. Moçambique é considerado um pais agrícola por causa da extensao de terra, cerca de 77% da populacao vive no campo e do campo dedicando-se a agricultura de subsistencia cujos rendimentos sao baixos, incertos e sazonais, a constituicao da república consagra a agricultura como base de desenvolvimento nacional (artigo 103 da CRM) e a produção alimentar como fundamental para o combate da pobreza absoluta.
@@ -13,6 +13,7 @@ Joao Mosca (2014),  fala das familias rurais (camponeses), e diz estar ter um pa
 Em (2012) Mosca. J e Selemane, falam das prioridades do PARP(2011-2014) que eram de melhorar e aumentar o acesso aos factores de producao, facilitar o acesso ao mercado e melhorar a gestao sustentavel dos recursos naturais neste caso a terra, agua, pescas e floresta, entretanto, concluem que nenhuma das accoes previstas pelo PARP para o desenvolvimento da agrucultura e melhoria des niveis de rendimento da familias rurais sao cumpridos.
 ##** Agricultura**
 A agricultura consiste num tipo de actividade desenvolvida pelo Homem e que o relaciona com a Terra de uma forma metódica e sistemática, tendo como objectivo a produção de alimentos. Vai desde a preparação do solo e sementeira, até à colheita e armazenamento, passando pela conservação e irrigação das culturas, combate a pragas e a diversos outros tipos de condicionalismos naturais e ainda as actividades de melhoria das espécies vegetais e animais. 
+
 Segundo Andreia Salvoid e Luiz Cunha, agricultura familiar é aquela em que a gestão, a propriedade e a maior parte do trabalho, vêm de indivíduos que mantêm entre si laços de sangue ou de casamento.(ABRAMOVAY, 1997, p.3)
 
 # Exercicio 3
@@ -21,7 +22,7 @@ Agricultura, Rendimento, Nível de vida, Politica, Constituicao da Republica
 
 # Exercicio 4
 **Discrepancia**
-Propoe-se a anlisa o facto de ter uma constituicao da republica que consagra a agricultura como base de desenvolvimento e o uma zona rural que mostra uma outra realidade contraria dos documetos como o nivel de pobreza e a estagnacao do nivel de rendimento das familias rurais (CRM, PARPA’s, PARP, PQG e outros).
+Propoe-se a analisar o facto de ter uma constituicao da republica que consagra a agricultura como base de desenvolvimento e o uma zona rural que mostra uma outra realidade contraria dos documetos como o nivel de pobreza e a estagnacao do nivel de rendimento das familias rurais (CRM, PARPA’s, PARP, PQG e outros).
 
 # Exercicio 5
 **Pergunta da Pesquisa**
