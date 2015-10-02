@@ -61,5 +61,5 @@ Nestas o Governo pode intervir mediante a criação de incentivos que favorecem 
 _**Politicas fiscais**_
 O governo moçambicano tem aplicado esta política através de taxas de importação e do IVA (imposto sobre o valor acrescentado). Porém este último não se aplica ao açúcar pois este apresenta isenção quanto a importação, sendo um produto básico de primeira necessidade. 
 
-_** Política de taxa de câmbio**_
+_**Política de taxa de câmbio**_
 Sendo que a taxa de câmbio é um preço central na economia de Moçambique, pois determina o nível de preços no mercado interno, esta tem efeitos na exportação e importação de bens e serviços. 
