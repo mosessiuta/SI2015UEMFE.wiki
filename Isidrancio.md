@@ -23,7 +23,7 @@ Exercício 2
 Em termos do cumprimento das metas estabelecidas para os indicadores macroeconomicos (M3,Inflação, e PIB Real), durante o período de 2006-2014 notou-se um desequilibrio entre as metas estabelecidas e as realizadas, tanto para o crescimento da oferta monetaria como também para o crescimento do produto e da taxa de inflação.
 O desvio com relação ao programado para os indicadores macroeconómicos na condução da política monetaria, dentre outros factores, pode estar associado a natureza e estabilidade da Velocidade de Circulação da Moeda. 
 
-### Discrêpancia
+### Discrepância
 
 Analisando o comportamneto da VCM em Moçambique no período que se pretende estudar o comportamento da VCM não muda conforme a definição de moeda adoptada, contrariando ao defendido pelos Clássicos (VCM constante) e ainda pelos Keynesianos (VCM imprevisível), a VCM apresentou um comportamento estável, o que leva a aferir que esta é previsível. 
 
@@ -42,7 +42,7 @@ Hipotese alternativa: A Velocidade de Circulacao da Moeda nao possui uma tendenc
 
 Exercício 3
 
-## Resulados dos Outros Estudos de Caso 
+## Resultados dos Outros Estudos de Caso 
 
 Do estudo feito em Tanzania no período compreendido entre 1967 e 1994, e ao longo deste, as quatro Velocidades (V1,V2,V3 e V4) apresentaram o mesmo comportamento.
 Constatou-se ainda, que contrariamente ao previsto pela teoria a VCM  é uma função decrescente da taxa de inflação esperada. O poder explanatório deste detreminante é fraco. O saldo monetário do período anterior teve um efeito insignificante na VCM na Tanzânia.
