@@ -1,4 +1,4 @@
-Welcome to the SI2015UEMFE wiki!# 
+# Welcome to the SI2015UEMFE wiki!#                           CHASSASSA MAUSSE## 
               Falhas No Sector De Energia Em Mocambique## 
 ## Sete anos após a reversão da Hidroeléctrica de Cahora Bassa(HCB) para o Estado moçambicano o nosso país continua a importar energia eléctrica e a perspectiva é que continue a comprar cada vez mais para "responder à procura interna" segundo um estudo do Centro de Integridade Pública que contastou ainda que a qualidade da energia é má e "as tarifas energéticas estão entre as mais altas da região" apesar de ser o segundo maior produtor de energia da África Austral.
 	
