@@ -31,7 +31,7 @@ Economias de escala- (Mankiw,2001,pp284), propriedade pela qual o custo total m�
 - Mercado do açúcar em Moçambique e fora do país;
 
 2-
-•  ** Discrepância**
+• ##  ** Discrepância**
 Sendo o açúcar exemplo de agronegócio em Moçambique, devido ao grande potencial demonstrado pelo país nesta área de actividade agrícola, segundo a empresa de prestação de previsão e consultoria Economist Inteligence Unit, o pais tem registrado nos últimos 5 anos uma produção média de 250mil toneladas anuais, das quais mais de metade é destinada a exportação para a União Europeia, EUA e para os países da região que representam os principais mercados do açúcar moçambicano. Porem apesar do grande potencial demonstrado pelo país neta área de actividade nota-se uma discrepância no que concerne ao consumo do produto final, dados indicam que grande parte do açúcar refinado consumido internamente é importado, visto que a produção nacional não responde completamente a demanda interna priorizando a exportação. 
 
 •	** Problema**
