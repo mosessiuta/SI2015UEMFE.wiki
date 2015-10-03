@@ -6,7 +6,7 @@
 
 ## Exercício 1: 
 ### Situação do Problema
-O problema central do endividamento público é que ele tem crescido bastante nos últimos tempos colocando o país no risco do sobreendividamento, no entanto tal não crescimento não se reflecte no desenvolvimento económico do país, se se olhar para lenta evolução do IDH em Moçambique.
+O problema central do endividamento público é que ele tem crescido bastante nos últimos tempos colocando o país no risco do sobreendividamento, no entanto tal crescimento não se reflecte no desenvolvimento económico do país, se se olhar para lenta evolução do IDH em Moçambique, em particular para sectores de educação e saúde.
 ### Breve revisão da literatura
 De forma genérica, entende-se por dívida, uma quantia emprestada acrescida de juros, com uma previsão de pagamento futuro. Tendo em conta a residência dos agentes envolvidos na contratação dos empréstimos distinguem-se duas categorias de dívida: dívida interna ou dívida externa. A tabela 1 abaixo resume as principais características da dívida interna e externa (GMD 2006, 2)
 Segundo (Teixeira 2005, 24) o desenvolvimento corresponde à ampliação das possibilidades de escolha, principalmente àquelas que dependem de factores socioculturais como saúde, edu¬cação, comunicação, direitos e liberdade. O desenvolvimento económico pode ser medido pelo Índice do Desenvolvimento Humano.
