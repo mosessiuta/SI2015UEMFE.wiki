@@ -41,9 +41,13 @@ Outras pesquisas sobre a dívida foram desenvolvidos nos anos 2004, 2010 e 2011 
 
 ## Referências Bibliográficas
 Gil, António Carlos. 2002. Como Elaborar Projectos de Pesquisa. 4o ed. São Paulo: Editor Atlas.
+
 GMD, Grupo Moçambicano da Dívida. 2004. “Dívida Pública em Moçambique: O endividamento externo e interno e considerações sobre suas ligações com a pobreza e desenvolvimento.” sMaputo, Moçambique.
+
 ———. 2006. “Divida Interna e Externa de Moçambique.” Maputo.
+
 Marina de Andrade, Marconi, e Eva Maria Lakatos. 2003. Fundamentos da Metodologia Científica. 5o ed. São Paulo: Altas.
+
 MEF, Ministério de Economia e Finanças. 2015. “Conta Geral do Estado.”
 Teixeira, N.G. 2005. Desenvolvimento Económico: Notas sobre o seu Financiamento. 2. São Paulo: Revista Desenbahia.
 
