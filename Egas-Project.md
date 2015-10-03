@@ -16,7 +16,7 @@ A médio e longo prazo, a sustentabilidade da dívida será verificada sempre qu
 O que ditou o aumento da dívida para o actual estágio da linha vermelha da insustentabilidade?
 A dívida pública promove crescimento e desenvolvimento económico?
 Qual é a relação entre o grau de sustentabilidade da dívida pública e o desenvolvimento económico
-Que medidas económicas devem ser tomadas para reverter o risco e a tendência de sobreendividamento a médio e longo prazo
+Que medidas económicas devem ser tomadas para reverter o risco e a tendência de sobreendividamento a médio e longo prazo?
 
 ## Exercício 2
 ### Descrição do Problema
