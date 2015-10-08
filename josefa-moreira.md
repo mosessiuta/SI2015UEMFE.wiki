@@ -14,6 +14,7 @@ METODOLOGIA	5
 Cronograma do projecto de pesquisa	5
 BIBLIOGRAFIA	6
 
+ TEMA :As Reformas do Sistema Tributario Mocambicano
 # NOTAS INTRODUTÓRIAS 
 Todos governos necessitam de financiamento para concretizarem as suas despesas correntes e de investimento com enfoque ao benefício social, para tal, eles tem recorrido aos tributos provenientes da sociedade mas nem sempre esses conseguem cobrir todos os gastos por si estipulados a realizar o que obriga aos estados recorrerem a fundos externos para o financiamento das despesas públicas. Sendo que um dos principais objectivos dos governos nos países em desenvolvimento é reduzir a dependência em relação ao financiamento externo no orçamento então estes têm desenvolvido mecanismos para o aumento das receitas nos seus Estados. Assim sendo Moçambique, que faz parte deste grupo e não fugindo a regra, vem desenvolvendo reformas no sector fiscal visando alargar a base tributária e consequentemente reduzir o peso da dependência orçamental em relação à ajuda externa. A sustentabilidade da dívida pública tem sido alvo de muitas discussões em todo o mundo, e aqui interessa-nos saber até que ponto a dívida pública moçambicana é sustentável.
 Para melhor discussão e compreensão das Reformas do Sistema Tributário Moçambicano, o trabalho apresenta as seguintes secções
